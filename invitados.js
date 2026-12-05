@@ -1,0 +1,28 @@
+// Lista de invitaciones. Link de cada una: index.html?i=NUMERO
+window.INVITACIONES = {
+  1:  { n: 2, nombres: ["Aminadab García", "Francisca Aparicio"] },
+  2:  { n: 3, nombres: ["Abisai García", "Hefziba Carrillo", "Santiago García"] },
+  3:  { n: 4, nombres: ["Carmen Mora", "Mizraim Sandoval", "Zuri Sandoval", "Nimsi Sandoval"] },
+  4:  { n: 2, nombres: ["Carolina Mora", "Edith Pérez"] },
+  5:  { n: 1, nombres: ["Patricia Mora"] },
+  6:  { n: 3, nombres: ["Helem Jiménez", "Claudio", "Gedeon"] },
+  7:  { n: 3, nombres: ["Samai Lastre", "2 acompañantes"] },
+  8:  { n: 1, nombres: ["Yago"] },
+  9:  { n: 1, nombres: ["Luis"] },
+  10: { n: 1, nombres: ["Diego Olmos"] },
+  11: { n: 1, nombres: ["Helem Rivera"] },
+  12: { n: 1, nombres: ["Zuri Vega"] },
+  13: { n: 1, nombres: ["Erick"] },
+  14: { n: 1, nombres: ["Vanessa"] },
+  15: { n: 4, nombres: ["Berenice González", "Dan Vázquez", "Seth Vázquez", "Itai Vázquez"] },
+  16: { n: 3, nombres: ["Hna. Mari", "Hno. Joel", "Benjamín Rangel"] },
+  17: { n: 1, nombres: ["Psicóloga"] },
+  18: { n: 2, nombres: ["Juan Farías y esposa"] },
+  19: { n: 1, nombres: ["Máximo"] },
+  20: { n: 1, nombres: ["Génesis Patlán"] },
+  21: { n: 3, nombres: ["Melina", "2 acompañantes"] },
+  22: { n: 1, nombres: ["Omar Navarro"] },
+  23: { n: 1, nombres: ["Edrei García"] },
+  24: { n: 1, nombres: ["Samaria Valle"] },
+  25: { n: 2, nombres: ["Andrik Mora", "mamá de Andrik"] }
+};

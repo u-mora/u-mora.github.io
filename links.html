@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Links de invitaciones</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:760px;margin:20px auto;padding:0 14px}
+input{width:100%;padding:10px;font-size:1rem;margin:6px 0 16px;box-sizing:border-box}
+.f{border-bottom:1px solid #ddd;padding:10px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.f div{flex:1 1 220px} small{color:#666;word-break:break-all}
+button,a.b{padding:8px 12px;border:1px solid #888;background:#fff;border-radius:6px;font-size:.9rem;text-decoration:none;color:#000;cursor:pointer}
+</style></head><body>
+<h2>Links de invitaciones</h2>
+<label>Dirección de tu página (pégala aquí cuando ya esté publicada):
+<input id="base" value="https://TUUSUARIO.github.io/TU-REPO/index.html"></label>
+<div id="lista"></div>
+<script src="invitados.js"></script>
+<script>
+var lista=document.getElementById("lista"),base=document.getElementById("base");
+function pintar(){
+  lista.innerHTML="";
+  Object.keys(INVITACIONES).forEach(function(k){
+    var v=INVITACIONES[k],link=base.value.trim()+"?i="+k,row=document.createElement("div");
+    row.className="f";
+    row.innerHTML="<div><b>Invitación "+k+"</b> · "+v.n+(v.n==1?" persona":" personas")+"<br>"+v.nombres.join(", ")+"<br><small>"+link+"</small></div>";
+    var c=document.createElement("button");c.textContent="Copiar";
+    c.onclick=function(){navigator.clipboard.writeText(link);c.textContent="¡Copiado!";setTimeout(function(){c.textContent="Copiar"},1200)};
+    var w=document.createElement("a");w.className="b";w.target="_blank";w.textContent="WhatsApp";
+    w.href="https://wa.me/?text="+encodeURIComponent("¡Lo logré! Te invito a celebrar mi titulación 🎓 "+link);
+    row.appendChild(c);row.appendChild(w);lista.appendChild(row);
+  });
+}
+base.oninput=pintar;pintar();
+</script></body></html>
