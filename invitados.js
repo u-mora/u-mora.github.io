@@ -24,5 +24,7 @@ window.INVITACIONES = {
   22: { n: 1, nombres: ["Omar Navarro"] },
   23: { n: 1, nombres: ["Edrei García"] },
   24: { n: 1, nombres: ["Samaria Valle"] },
-  25: { n: 2, nombres: ["Andrik Mora", "mamá de Andrik"] }
+  25: { n: 2, nombres: ["Andrik Mora", "mamá de Andrik"] },
+  26: { n: 1, nombres: ["Naomi Mares"] }
+
 };
