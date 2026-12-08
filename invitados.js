@@ -16,7 +16,7 @@ window.INVITACIONES = {
   14: { n: 1, nombres: ["Vanessa"] },
   15: { n: 4, nombres: ["Berenice González", "Dan Vázquez", "Seth Vázquez", "Itai Vázquez"] },
   16: { n: 3, nombres: ["Hna. Mari", "Hno. Joel", "Benjamín Rangel"] },
-  17: { n: 1, nombres: ["Psicóloga"] },
+  17: { n: 1, nombres: ["Guadalupe Pérez Velázquez"] },
   18: { n: 2, nombres: ["Juan Farías y esposa"] },
   19: { n: 1, nombres: ["Máximo"] },
   20: { n: 1, nombres: ["Génesis Patlán"] },
