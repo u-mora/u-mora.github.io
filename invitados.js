@@ -28,5 +28,5 @@ window.INVITACIONES = {
   26: { n: 1, nombres: ["Naomi Mares"] },
   27: { n: 2, nombres: ["Santini y Karen"] },
   28: { n: 2, nombres: ["Pichardo y Karen"] },
-
+  29: { n: 3, nombres: ["Nimsi Flores y 2 acompañantes"] },
 };
